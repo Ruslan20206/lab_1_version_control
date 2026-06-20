@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація на сайті програмістів</title>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Реєстрація на сайті програмістів</h1>
+        
+        <form action="process.php" method="POST">
+            
+            <div class="form-group">
+                <label for="surname">Прізвище:</label>
+                <input type="text" id="surname" name="surname" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="name">Ім'я:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="patronymic">По-батькові:</label>
+                <input type="text" id="patronymic" name="patronymic">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="country">Вибір країни:</label>
+                <select id="country" name="country" required>
+                    <option value="">-- Оберіть країну --</option>
+                    <option value="ukraine">Україна</option>
+                    <option value="poland">Польща</option>
+                    <option value="germany">Німеччина</option>
+                    <option value="usa">США</option>
+                    <option value="canada">Канада</option>
+                    <option value="uk">Великобританія</option>
+                    <option value="france">Франція</option>
+                    <option value="spain">Іспанія</option>
+                    <option value="italy">Італія</option>
+                    <option value="netherlands">Нідерланди</option>
+                    <option value="sweden">Швеція</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Вибір міста:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="city" value="kyiv" checked> Київ</label>
+                    <label><input type="radio" name="city" value="lviv"> Львів</label>
+                    <label><input type="radio" name="city" value="odesa"> Одеса</label>
+                    <label><input type="radio" name="city" value="kharkiv"> Харків</label>
+                    <label><input type="radio" name="city" value="dnipro"> Дніпро</label>
+                    <label><input type="radio" name="city" value="zaporizhzhia"> Запоріжжя</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Вибір мови:</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="lang_ukrainian" value="ukrainian"> Українська</label>
+                    <label><input type="checkbox" name="lang_english" value="english"> Англійська</label>
+                    <label><input type="checkbox" name="lang_polish" value="polish"> Польська</label>
+                    <label><input type="checkbox" name="lang_german" value="german"> Німецька</label>
+                    <label><input type="checkbox" name="lang_french" value="french"> Французька</label>
+                    <label><input type="checkbox" name="lang_spanish" value="spanish"> Іспанська</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="proglang">Вибір мови програмування (утримуйте SHIFT для вибору кількох):</label>
+                <select id="proglang" name="proglang" multiple size="10">
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="csharp">C#</option>
+                    <option value="cpp">C++</option>
+                    <option value="php">PHP</option>
+                    <option value="ruby">Ruby</option>
+                    <option value="go">Go</option>
+                    <option value="swift">Swift</option>
+                    <option value="kotlin">Kotlin</option>
+                    <option value="rust">Rust</option>
+                    <option value="typescript">TypeScript</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" name="password" required maxlength="20" size="30">
+            </div>
+            
+            <div class="form-group">
+                <label for="additional">Додаткова інформація:</label>
+                <textarea id="additional" name="additional" rows="5" cols="50" placeholder="Розкажіть про себе, свій досвід програмування..."></textarea>
+            </div>
+            
+            <input type="hidden" name="student" value="Руслан">
+
+            
+            <div class="button-group">
+                <button type="submit">Зареєструватися</button>
+                <button type="reset">Очистити форму</button>
+            </div>
+            
+        </form>
+    </div>
+</body>
+</html>
